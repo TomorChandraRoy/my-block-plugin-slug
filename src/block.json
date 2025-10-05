@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/my-dynamic-block",
+  "version": "0.1.0",
+  "title": "My Dynamic Block",
+  "category": "widgets",
+  "icon": "smiley",
+  "description": "Example block scaffolded with Create Block tool.",
+	"textdomain": "my-dynamic-block",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "ripon block.json thake title"
+    },
+		"age": {
+      "type": "number",
+      "default": 24
+    },
+    "year": {
+      "type": "number",
+      "default": 2025
+    },
+    "textAlign": {
+      "type": "string",
+      "default": "left"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#000000"
+    }
+  },
+  "example": {},
+  "supports": {
+    "html": false,
+    "align": ["wide","full"]
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./view.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}
